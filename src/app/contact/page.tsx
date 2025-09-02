@@ -1,154 +1,63 @@
 "use client";
-import { useState } from "react";
+// import { useState } from "react";
 import AnimatedElement from "@/components/AnimatedElement";
 import DefaultLayout from "@/components/Layouts/DefaultLayout";
 import Link from "next/link";
 
 export default function Contact() {
-  const [formData, setFormData] = useState({
-    name: "",
-    email: "",
-    company: "",
-    message: "",
-  });
+  // const [formData, setFormData] = useState({
+  //   name: "",
+  //   email: "",
+  //   company: "",
+  //   message: "",
+  // });
 
-  const handleInputChange = (
-    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
-  ) => {
-    const { name, value } = e.target;
-    setFormData((prev) => ({
-      ...prev,
-      [name]: value,
-    }));
-  };
+  // const handleInputChange = (
+  //   e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
+  // ) => {
+  //   const { name, value } = e.target;
+  //   setFormData((prev) => ({
+  //     ...prev,
+  //     [name]: value,
+  //   }));
+  // };
 
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    // Handle form submission here
-    console.log("Form submitted:", formData);
-    // You can add form submission logic here
-  };
+  // const handleSubmit = (e: React.FormEvent) => {
+  //   e.preventDefault();
+  //   console.log("Form submitted:", formData);
+  // };
 
   return (
     <DefaultLayout>
       <div
         className="w-full min-h-screen bg-white pt-[120px] px-4 md:px-12 lg:px-18"
-        // style={{
-        //   backgroundImage: "url('/southbull.png')",
-        //   backgroundSize: "cover",
-        //   backgroundPosition: "center",
-        //   backgroundRepeat: "no-repeat",
-        //   backgroundAttachment: "fixed",
-        // }}
+        style={{
+          backgroundImage: "url('/cow.jpg')",
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+          backgroundRepeat: "no-repeat",
+          backgroundAttachment: "fixed",
+        }}
       >
-        <div className="absolute inset-0 bg-white/20"></div>
+        <div className="absolute inset-0 bg-white/90"></div>
         <div className="max-w-6xl mx-auto">
           {/* Header Section */}
           <AnimatedElement className="mb-12 text-center">
             <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-4">
               Contact Us
             </h1>
-            <p className="text-lg max-w-2xl mx-auto">
+            <p className="text-lg max-w-xl mx-auto">
               Get in touch with us for premium Angus beef export inquiries and
               business opportunities.
             </p>
           </AnimatedElement>
 
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 pb-12">
-            {/* Contact Form Section */}
-            <AnimatedElement className="bg-gray-50 p-8 rounded-lg shadow-sm bg-white/90 backdrop-blur-lg">
-              <h2 className="text-2xl font-semibold text-gray-900 mb-6">
-                Send us a Message
-              </h2>
-              <form onSubmit={handleSubmit} className="space-y-6">
-                <div>
-                  <label
-                    htmlFor="name"
-                    className="block text-sm font-medium text-gray-900 mb-2"
-                  >
-                    Name *
-                  </label>
-                  <input
-                    type="text"
-                    id="name"
-                    name="name"
-                    value={formData.name}
-                    onChange={handleInputChange}
-                    required
-                    className="text-gray-900 w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors"
-                    placeholder="Your full name"
-                  />
-                </div>
-
-                <div>
-                  <label
-                    htmlFor="email"
-                    className="block text-sm font-medium text-gray-900 mb-2"
-                  >
-                    Email *
-                  </label>
-                  <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    value={formData.email}
-                    onChange={handleInputChange}
-                    required
-                    className="text-gray-900 w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors"
-                    placeholder="your.email@company.com"
-                  />
-                </div>
-
-                <div>
-                  <label
-                    htmlFor="company"
-                    className="block text-sm font-medium text-gray-900 mb-2"
-                  >
-                    Company
-                  </label>
-                  <input
-                    type="text"
-                    id="company"
-                    name="company"
-                    value={formData.company}
-                    onChange={handleInputChange}
-                    className="text-gray-900 w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors"
-                    placeholder="Your company name"
-                  />
-                </div>
-
-                <div>
-                  <label
-                    htmlFor="message"
-                    className="block text-sm font-medium text-gray-900 mb-2"
-                  >
-                    Message *
-                  </label>
-                  <textarea
-                    id="message"
-                    name="message"
-                    value={formData.message}
-                    onChange={handleInputChange}
-                    required
-                    rows={6}
-                    className="text-gray-900 w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors resize-vertical"
-                    placeholder="Tell us about your requirements, quantity needed, or any questions you may have..."
-                  />
-                </div>
-
-                <button
-                  type="submit"
-                  className="cursor-pointer w-full bg-[var(--southbull-blue)] px-6 py-3 rounded-md font-medium hover:bg-[var(--southbull-blue)]/80 text-[var(--text-color-light)] transition-colors focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2"
-                >
-                  Send Message
-                </button>
-              </form>
-            </AnimatedElement>
-
+          {/* <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 pb-12"> */}
+          <div className="flex flex-col justify-center items-center pb-12">
             {/* Direct Contact Information */}
-            <AnimatedElement className="space-y-8">
-              <div>
-                <h2 className="text-2xl font-semibold mb-6">Direct Contact</h2>
+            <AnimatedElement className="space-y-8 md:w-8/12 max-w-[490px]">
+              
+                {/* <h2 className="text-2xl font-semibold mb-6">Direct Contact</h2> */}
                 <div className="rounded-lg p-6 shadow-sm bg-white/90 backdrop-blur-lg">
                   <div className="space-y-4">
                     <div className="flex items-start space-x-3">
@@ -245,10 +154,10 @@ export default function Contact() {
                     </div>
                   </div>
                 </div>
-              </div>
+              
 
               {/* Additional Contact Methods */}
-              <div className="rounded-lg p-6 bg-white/90 backdrop-blur-lg">
+              <div className="rounded-lg p-6 shadow-sm bg-white/90 backdrop-blur-lg">
                 <h3 className="text-lg font-medium text-blue-900 mb-4">
                   Quick Contact
                 </h3>
@@ -285,6 +194,95 @@ export default function Contact() {
                 </div>
               </div>
             </AnimatedElement>
+            {/* Contact Form Section */}
+            {/* <AnimatedElement className="p-8 rounded-lg shadow-sm bg-white/90 backdrop-blur-lg">
+              <h2 className="text-2xl font-semibold text-gray-900 mb-6">
+                Send us a Message
+              </h2>
+              <form onSubmit={handleSubmit} className="space-y-6">
+                <div>
+                  <label
+                    htmlFor="name"
+                    className="block text-sm font-medium text-gray-900 mb-2"
+                  >
+                    Name *
+                  </label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    value={formData.name}
+                    onChange={handleInputChange}
+                    required
+                    className="text-gray-900 w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors"
+                    placeholder="Your full name"
+                  />
+                </div>
+
+                <div>
+                  <label
+                    htmlFor="email"
+                    className="block text-sm font-medium text-gray-900 mb-2"
+                  >
+                    Email *
+                  </label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    value={formData.email}
+                    onChange={handleInputChange}
+                    required
+                    className="text-gray-900 w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors"
+                    placeholder="your.email@company.com"
+                  />
+                </div>
+
+                <div>
+                  <label
+                    htmlFor="company"
+                    className="block text-sm font-medium text-gray-900 mb-2"
+                  >
+                    Company
+                  </label>
+                  <input
+                    type="text"
+                    id="company"
+                    name="company"
+                    value={formData.company}
+                    onChange={handleInputChange}
+                    className="text-gray-900 w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors"
+                    placeholder="Your company name"
+                  />
+                </div>
+
+                <div>
+                  <label
+                    htmlFor="message"
+                    className="block text-sm font-medium text-gray-900 mb-2"
+                  >
+                    Message *
+                  </label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    value={formData.message}
+                    onChange={handleInputChange}
+                    required
+                    rows={6}
+                    className="text-gray-900 w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors resize-vertical"
+                    placeholder="Tell us about your requirements, quantity needed, or any questions you may have..."
+                  />
+                </div>
+
+                <button
+                  type="submit"
+                  className="cursor-pointer w-full bg-[var(--southbull-blue)] px-6 py-3 rounded-md font-medium hover:bg-[var(--southbull-blue)]/80 text-[var(--text-color-light)] transition-colors focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2"
+                >
+                  Send Message
+                </button>
+              </form>
+            </AnimatedElement> */}
           </div>
         </div>
       </div>

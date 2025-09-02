@@ -8,27 +8,27 @@ export default function Certifications() {
     <DefaultLayout>
       <div
         className="w-full h-screen bg-white px-4 md:px-12 lg:px-18 flex flex-col justify-start pt-[120px]"
-        // style={{
-        //   backgroundImage: "url('/southbull.png')",
-        //   backgroundSize: "cover",
-        //   backgroundPosition: "center",
-        //   backgroundRepeat: "no-repeat",
-        //   backgroundAttachment: "fixed",
-        // }}
+        style={{
+          backgroundImage: "url('/cow.jpg')",
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+          backgroundRepeat: "no-repeat",
+          backgroundAttachment: "fixed",
+        }}
       >
-        <div className="absolute inset-0 bg-white/20"></div>
+        <div className="absolute inset-0 bg-white/90"></div>
         <AnimatedElement className="mb-6 max-w-5xl text-left">
           <h1 className="text-2xl leading-tight md:text-3xl lg:text-4xl font-bold">
             Our Certifications
           </h1>
-          <h3 className="text-xl leading-relaxed mt-4">
-            EU-approved facilities
+          <h3 className="text-xl leading-relaxed mt-1">
+            ✅ EU-approved facilities
             <br />
-            HACCP compliance
+            ✅ HACCP compliance
             <br />
-            Halal beef available upon request
+            ✅ Halal beef available upon request
             <br />
-            Full traceability from farm to delivery
+            ✅ Full traceability from farm to delivery
           </h3>
         </AnimatedElement>
         <AnimatedElement className="mb-6 max-w-5xl text-left">
@@ -36,33 +36,33 @@ export default function Certifications() {
             {/* icons */}
             <div className="flex items-center gap-2">
               <Image
-                src="/eu-logo.png"
+                src="/certs/eu.png"
                 alt="EU"
                 width={100}
                 height={100}
-                className="w-10 h-10"
+                className="w-15 h-15"
               />
               <Image
-                src="/haccp-logo.png"
+                src="/certs/haccp.png"
                 alt="HACCP"
                 width={100}
                 height={100}
-                className="w-10 h-10"
+                className="w-20 h-20"
               />
               <Image
-                src="/halal-logo.png"
+                src="/certs/halal.png"
                 alt="Halal"
                 width={100}
                 height={100}
-                className="w-10 h-10"
+                className="w-15 h-15"
               />
-              <Image
-                src="/traceability-logo.png"
+              {/* <Image
+                src="/certs/traceability.png"
                 alt="Traceability"
                 width={100}
                 height={100}
-                className="w-10 h-10"
-              />
+                className="w-22 h-20"
+              /> */}
             </div>
           </Link>
         </AnimatedElement>

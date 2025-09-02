@@ -8,20 +8,20 @@ export default function Markets() {
     <DefaultLayout>
       <div
         className="w-full h-screen bg-white px-4 md:px-12 lg:px-18 flex flex-col justify-start pt-[120px]"
-        // style={{
-        //   backgroundImage: "url('/southbull.png')",
-        //   backgroundSize: "cover",
-        //   backgroundPosition: "center",
-        //   backgroundRepeat: "no-repeat",
-        //   backgroundAttachment: "fixed",
-        // }}
+        style={{
+          backgroundImage: "url('/cow.jpg')",
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+          backgroundRepeat: "no-repeat",
+          backgroundAttachment: "fixed",
+        }}
       >
-        <div className="absolute inset-0 bg-white/20"></div>
+        <div className="absolute inset-0 bg-white/90"></div>
         <AnimatedElement className="mb-6 max-w-5xl text-left">
           <h1 className="text-2xl leading-tight md:text-3xl lg:text-4xl font-bold">
             International Markets
           </h1>
-          <h3 className="text-xl leading-relaxed mt-4">
+          <h3 className="text-xl leading-relaxed mt-1">
             We export to international markets: China, USA, European Union,
             Israel, among others.
             <br />
@@ -31,8 +31,7 @@ export default function Markets() {
         </AnimatedElement>
         <AnimatedElement className="mb-6 max-w-5xl text-left">
           <div className="">
-            {/* <Image src="/markets.png" alt="Markets" width={1000} height={600} className="w-full h-full object-cover" /> */}
-            <Image src="/markets.png" alt="Markets" width={10} height={10} />
+            <Image src="/map.jpg" alt="Markets" width={1000} height={600} className="w-full h-full object-cover" />
           </div>
         </AnimatedElement>
         <AnimatedElement className="mb-6 max-w-5xl text-left">

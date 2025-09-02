@@ -199,7 +199,7 @@ const Navbar = (props: {
 
         {/* Mobile dropdown menu */}
         {mobileMenuOpen && (
-          <div className="absolute top-full left-0 w-full sm:w-1/2 bg-white/0 backdrop-blur-xl shadow-md mt-1 py-2 lg:hidden z-50">
+          <div className="absolute top-full left-0 w-full sm:w-1/2 bg-[#e4e4e3] backdrop-blur-xl shadow-md mt-1 py-2 lg:hidden z-50">
             <ul className="flex flex-col space-y-3 px-4">
               <li>
                 <Link href="/about-us">
