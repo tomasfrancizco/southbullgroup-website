@@ -2,6 +2,7 @@
 import { useState } from "react";
 import AnimatedElement from "@/components/AnimatedElement";
 import DefaultLayout from "@/components/Layouts/DefaultLayout";
+import Link from "next/link";
 
 export default function Contact() {
   const [formData, setFormData] = useState({
@@ -186,10 +187,10 @@ export default function Contact() {
                       <div>
                         <p className="text-gray-600">Email</p>
                         <a
-                          href="mailto:info@southbullgroup.com"
+                          href="mailto:commercial@southbullgroup.com"
                           className="text-blue-600 hover:text-blue-800 transition-colors"
                         >
-                          info@southbullgroup.com
+                          commercial@southbullgroup.com
                         </a>
                       </div>
                     </div>
@@ -231,7 +232,15 @@ export default function Contact() {
                       </div>
                       <div>
                         <p className="text-gray-600">Address</p>
-                        <p className="text-gray-900">Montevideo, Uruguay</p>
+                        <Link
+                          href="https://maps.app.goo.gl/heMSrQtEyWCBSzb7A"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          <p className="text-gray-900">
+                            Juncal 1378 #501 Montevideo - Uruguay
+                          </p>
+                        </Link>
                       </div>
                     </div>
                   </div>
