@@ -186,10 +186,10 @@ export default function Contact() {
                       <div>
                         <p className="text-gray-600">Email</p>
                         <a
-                          href="mailto:sales@southbull.uy"
+                          href="mailto:info@southbullgroup.com"
                           className="text-blue-600 hover:text-blue-800 transition-colors"
                         >
-                          sales@southbull.uy
+                          info@southbullgroup.com
                         </a>
                       </div>
                     </div>
@@ -245,7 +245,7 @@ export default function Contact() {
                 </h3>
                 <div className="space-y-3">
                   <a
-                    href="mailto:sales@southbull.uy"
+                    href="mailto:info@southbullgroup.com"
                     className="flex items-center justify-center w-full bg-[var(--southbull-blue)] px-4 py-3 rounded-md font-medium hover:bg-[var(--southbull-blue)]/80 text-[var(--text-color-light)] transition-colors"
                   >
                     <svg
