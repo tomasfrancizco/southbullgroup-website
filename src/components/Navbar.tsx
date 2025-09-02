@@ -101,7 +101,7 @@ const Navbar = (props: {
 
   return (
     <header
-      className={`fixed top-0 z-999 flex w-full bg-white drop-shadow-1 dark:bg-boxdark dark:drop-shadow-none outline outline-gray-100 transition-opacity duration-300 ease-in-out ${
+      className={`fixed top-0 z-999 flex w-full bg-white/0 backdrop-blur-xl dark:drop-shadow-none transition-opacity duration-300 ease-in-out ${
         visible ? "opacity-100 translate-y-0" : "opacity-0 pointer-events-none"
       }`}
     >
@@ -115,7 +115,7 @@ const Navbar = (props: {
               setMobileMenuOpen(!mobileMenuOpen);
               props.setSidebarOpen(!props.sidebarOpen);
             }}
-            className="z-99999 block rounded-sm border border-stroke bg-white p-1.5 shadow-sm dark:border-strokedark dark:bg-boxdark lg:hidden"
+            className="z-99999 block rounded-sm border border-gray-400 bg-white/0 backdrop-blur-xl p-1.5 shadow-sm lg:hidden"
           >
             <span className="relative block h-5.5 w-5.5 cursor-pointer">
               <span className="du-block absolute right-0 h-full w-full">
@@ -155,14 +155,14 @@ const Navbar = (props: {
         {/* SouthBull logo - hidden on small screens */}
         <div className="hidden lg:block">
           <Link href="/">
-            <p className="text-gray-400 hover:text-gray-900">South Bull Group</p>
+            <p className="text-[var(--text-color)] hover:text-blue-900">South Bull Group</p>
           </Link>
         </div>
 
         {/* SouthBull logo - visible only on small screens, positioned to the right */}
         <div className="lg:hidden ml-auto">
           <Link href="/">
-            <p className="text-gray-400 hover:text-gray-900">South Bull Group</p>
+            <p className="text-[var(--text-color)] hover:text-blue-900">South Bull Group</p>
           </Link>
         </div>
 
@@ -171,27 +171,27 @@ const Navbar = (props: {
           <ul className="flex items-center gap-8 2xsm:gap-4">
             <li>
               <Link href="/about-us">
-                <p className="text-gray-400 hover:text-gray-900">About us</p>
+                <p className="text-[var(--text-color)] hover:text-blue-900">About us</p>
               </Link>
             </li>
             <li>
               <Link href="/products">
-                <p className="text-gray-400 hover:text-gray-900">Products</p>
+                <p className="text-[var(--text-color)] hover:text-blue-900">Products</p>
               </Link>
             </li>
             <li>
               <Link href="/certifications">
-                <p className="text-gray-400 hover:text-gray-900">Certifications</p>
+                <p className="text-[var(--text-color)] hover:text-blue-900">Certifications</p>
               </Link>
             </li>
             <li>
               <Link href="/markets">
-                <p className="text-gray-400 hover:text-gray-900">Markets</p>
+                <p className="text-[var(--text-color)] hover:text-blue-900">Markets</p>
               </Link>
             </li>
             <li>
               <Link href="/contact">
-                <p className="text-gray-400 hover:text-gray-900">Contact</p>
+                <p className="text-[var(--text-color)] hover:text-blue-900">Contact</p>
               </Link>
             </li>
           </ul>
@@ -199,39 +199,39 @@ const Navbar = (props: {
 
         {/* Mobile dropdown menu */}
         {mobileMenuOpen && (
-          <div className="absolute top-full left-0 w-full sm:w-1/2  bg-white shadow-md mt-1 py-2 lg:hidden z-50">
+          <div className="absolute top-full left-0 w-full sm:w-1/2 bg-white/0 backdrop-blur-xl shadow-md mt-1 py-2 lg:hidden z-50">
             <ul className="flex flex-col space-y-3 px-4">
               <li>
                 <Link href="/about-us">
-                  <p className="text-gray-400 hover:text-gray-900 py-2">
+                  <p className="text-[var(--text-color)] hover:text-blue-900 py-2">
                     About us
                   </p>
                 </Link>
               </li>
               <li>
                 <Link href="/products">
-                  <p className="text-gray-400 hover:text-gray-900 py-2">
+                  <p className="text-[var(--text-color)] hover:text-blue-900 py-2">
                     Products
                   </p>
                 </Link>
               </li>
               <li>
                 <Link href="/certifications">
-                  <p className="text-gray-400 hover:text-gray-900 py-2">
+                  <p className="text-[var(--text-color)] hover:text-blue-900 py-2">
                     Certifications
                   </p>
                 </Link>
               </li>
               <li>
                 <Link href="/markets">
-                  <p className="text-gray-400 hover:text-gray-900 py-2">
+                  <p className="text-[var(--text-color)] hover:text-blue-900 py-2">
                     Markets
                   </p>
                 </Link>
               </li>
               <li>
                 <Link href="/contact">
-                  <p className="text-gray-400 hover:text-gray-900 py-2">
+                  <p className="text-[var(--text-color)] hover:text-blue-900 py-2">
                     Contact
                   </p>
                 </Link>
