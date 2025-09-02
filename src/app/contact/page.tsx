@@ -207,10 +207,10 @@ export default function Contact() {
                       <div>
                         <p className="text-gray-600">Tel/WhatsApp</p>
                         <a
-                          href="tel:+598"
+                          href="tel:+5491127163700"
                           className="text-blue-600 hover:text-blue-800 transition-colors"
                         >
-                          +598 [número]
+                          +54 9 11 2716 3700
                         </a>
                       </div>
                     </div>
@@ -259,7 +259,7 @@ export default function Contact() {
                     Send Email
                   </a>
                   <a
-                    href="https://wa.me/598"
+                    href="https://wa.me/5491127163700"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center justify-center w-full bg-green-600 px-4 py-3 rounded-md font-medium hover:bg-green-700 text-[var(--text-color-light)] transition-colors"
