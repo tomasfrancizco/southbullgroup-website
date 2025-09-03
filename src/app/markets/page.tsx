@@ -31,7 +31,7 @@ export default function Markets() {
         </AnimatedElement>
         <AnimatedElement className="mb-6 max-w-5xl text-left">
           <div className="">
-            <Image src="/map.jpg" alt="Markets" width={1000} height={600} className="w-full h-full object-cover" />
+            <Image src="/markets.png" alt="Markets" width={1000} height={600} className="w-full h-full object-cover" />
           </div>
         </AnimatedElement>
         <AnimatedElement className="mb-6 max-w-5xl text-left">
